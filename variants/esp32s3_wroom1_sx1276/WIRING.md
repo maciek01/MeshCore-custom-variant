@@ -9,8 +9,8 @@
 ├─────────────────────┤         ├──────────────┤
 │                     │         │              │
 │  GPIO 10 (NSS) ─────┼────────►│  NSS (CS)    │
-│  GPIO  9 (DIO0)─────┼────────►│  DIO0        │
-│  GPIO  8 (RESET)────┼────────►│  RESET       │
+│  GPIO  1 (DIO0)─────┼────────►│  DIO0        │
+│  GPIO 15 (RESET)────┼────────►│  RESET       │
 │  GPIO 12 (SCK) ─────┼────────►│  SCK         │
 │  GPIO 13 (MISO)◄────┼─────────│  MISO        │
 │  GPIO 11 (MOSI)─────┼────────►│  MOSI        │
@@ -32,8 +32,8 @@
 | Function    | ESP32-S3 Pin | SX1276 Pin | Direction | Required |
 |-------------|--------------|------------|-----------|----------|
 | Chip Select | GPIO 10      | NSS        | Output    | ✅ Yes   |
-| Interrupt   | GPIO 9       | DIO0       | Input     | ✅ Yes   |
-| Reset       | GPIO 8       | RESET      | Output    | ✅ Yes   |
+| Interrupt   | GPIO 1       | DIO0       | Input     | ✅ Yes   |
+| Reset       | GPIO 15      | RESET      | Output    | ✅ Yes   |
 | SPI Clock   | GPIO 12      | SCK        | Output    | ✅ Yes   |
 | SPI MISO    | GPIO 13      | MISO       | Input     | ✅ Yes   |
 | SPI MOSI    | GPIO 11      | MOSI       | Output    | ✅ Yes   |

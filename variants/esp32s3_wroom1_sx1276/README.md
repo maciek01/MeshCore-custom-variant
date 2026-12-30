@@ -15,8 +15,8 @@ Edit `platformio.ini` to match your actual wiring:
 
 ```
 P_LORA_NSS=10      # Chip Select (CS) - GPIO 10
-P_LORA_DIO_0=9     # DIO0 interrupt (REQUIRED) - GPIO 9
-P_LORA_RESET=8     # Reset pin - GPIO 8
+P_LORA_DIO_0=1     # DIO0 interrupt (REQUIRED) - GPIO 1
+P_LORA_RESET=15    # Reset pin - GPIO 15
 P_LORA_SCLK=12     # SPI Clock - GPIO 12
 P_LORA_MISO=13     # SPI MISO - GPIO 13
 P_LORA_MOSI=11     # SPI MOSI - GPIO 11
@@ -36,8 +36,8 @@ Uncomment and configure in `platformio.ini` if needed:
 ESP32-S3         SX1276
 ---------        ------
 GPIO 10    -->   NSS (CS)
-GPIO 9     -->   DIO0
-GPIO 8     -->   RESET
+GPIO 1     -->   DIO0
+GPIO 15    -->   RESET
 GPIO 12    -->   SCK
 GPIO 13    -->   MISO
 GPIO 11    -->   MOSI
